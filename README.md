@@ -6,14 +6,14 @@
 
 ### Senior WordPress Developer | PHP Backend Engineer | WooCommerce Specialist
 
-**8.5+ Years of Professional Development Experience**
+**8.6+ Years of Professional Development Experience**
 
 I architect and develop scalable WordPress solutions, custom plugins, WooCommerce platforms, backend systems and API integrations.
 
 <p>
-<a href="https://shubham197.github.io/shubham-biswas-portfolio/"><img src="https://img.shields.io/badge/🌐_EXPLORE_MY_PORTFOLIO-06B6D4?style=for-the-badge&labelColor=0B1220" alt="Portfolio"/></a>
+<a href="https://shubham197.github.io/portfolio/"><img src="https://img.shields.io/badge/🌐_EXPLORE_MY_PORTFOLIO-06B6D4?style=for-the-badge&labelColor=0B1220" alt="Portfolio"/></a>
 <a href="https://github.com/Shubham197"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/shubham-biswas-a2a51a435/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/shubhambiswas097/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:shubham.biswas097@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
@@ -308,13 +308,13 @@ I'm interested in opportunities involving:
 
 <div align="center">
 
-<a href="https://shubham197.github.io/shubham-biswas-portfolio/">
+<a href="https://shubham197.github.io/portfolio/">
 <img src="https://img.shields.io/badge/VISIT_MY_PROFESSIONAL_PORTFOLIO-EXPLORE_PROJECTS-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio"/>
 </a>
 
 **Explore my professional experience, projects, technical expertise and development work.**
 
-[🌐 shubham197.github.io/shubham-biswas-portfolio](https://shubham197.github.io/shubham-biswas-portfolio/)
+[🌐 shubham197.github.io/portfolio](https://shubham197.github.io/portfolio/)
 
 </div>
 
@@ -328,11 +328,11 @@ Have a WordPress project, WooCommerce requirement, backend challenge or professi
 |---|---|
 | Name | Shubham Biswas |
 | Email | shubham.biswas097@gmail.com |
-| Phone | +91 97602 74979 |
+| Phone | +91-9760274979 |
 | WhatsApp | [Send Message](https://wa.me/919760274979) |
-| Portfolio | [Visit Portfolio](https://shubham197.github.io/shubham-biswas-portfolio/) |
+| Portfolio | [Visit Portfolio](https://shubham197.github.io/portfolio/) |
 | GitHub | [Shubham197](https://github.com/Shubham197) |
-| LinkedIn | [Connect on LinkedIn](https://www.linkedin.com/in/shubham-biswas-a2a51a435/) |
+| LinkedIn | [Connect on LinkedIn](https://www.linkedin.com/in/shubhambiswas097/) |
 | Location | Mohali, Punjab, India |
 
 ---
