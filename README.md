@@ -1,16 +1,25 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0E75B6&height=200&section=header&text=Shubham%20Biswas&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Profile Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1220,164E8A,06B6D4&height=230&section=header&text=SHUBHAM%20BISWAS&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Senior%20WordPress%20Developer%20%7C%20PHP%20Backend%20Engineer&descSize=17&descAlignY=58" width="100%" alt="Shubham Biswas banner"/>
 
 # 👋 Hi, I'm Shubham Biswas
 
 ### Senior WordPress Developer | PHP Backend Engineer | WooCommerce Specialist
 
-Building scalable WordPress solutions, custom plugins, WooCommerce platforms, API integrations and high-performance backend systems.
+**8.5+ Years of Professional Development Experience**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0E75B6?style=for-the-badge)](https://shubham197.github.io/shubham-biswas-portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/Shubham197)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shubham-biswas-a2a51a435/)
+I architect and develop scalable WordPress solutions, custom plugins, WooCommerce platforms, backend systems and API integrations.
+
+<p>
+<a href="https://shubham197.github.io/shubham-biswas-portfolio/"><img src="https://img.shields.io/badge/🌐_EXPLORE_MY_PORTFOLIO-06B6D4?style=for-the-badge&labelColor=0B1220" alt="Portfolio"/></a>
+<a href="https://github.com/Shubham197"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/shubham-biswas-a2a51a435/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:shubham.biswas097@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=850&lines=Senior+WordPress+Developer;PHP+Backend+Engineer;WooCommerce+Specialist;Custom+Plugin+Developer;REST+API+Integration+Engineer;Website+Performance+Optimizer" alt="Typing animation"/>
+
+<img src="https://komarev.com/ghpvc/?username=Shubham197&label=PROFILE%20VIEWS&color=06B6D4&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
@@ -18,239 +27,274 @@ Building scalable WordPress solutions, custom plugins, WooCommerce platforms, AP
 
 ## 👨‍💻 About Me
 
-I'm a **Senior WordPress Developer and PHP Backend Engineer** with **8.5+ years of professional experience** specializing in developing, customizing, optimizing and maintaining WordPress websites and web applications.
+I'm a **Senior WordPress Developer and PHP Backend Engineer** with more than 8.5 years of professional experience in developing, customizing, optimizing and maintaining WordPress websites and web applications.
 
-My primary expertise is WordPress backend development, including custom plugin architecture, theme development, WooCommerce customization, REST API integrations, database optimization and website security.
+My primary specialization is WordPress backend development. I build custom plugins, themes, WooCommerce functionality, REST APIs and database-driven solutions.
 
-I enjoy transforming complex business requirements into scalable, secure and maintainable digital solutions.
+I focus on writing clean, secure, reusable and maintainable code while ensuring excellent performance and reliability.
 
-### Professional Expertise
+### My Core Strengths
 
-- 8.5+ years of professional WordPress and PHP development experience.
-- Custom WordPress plugin and theme development.
-- WooCommerce customization and eCommerce solutions.
-- Advanced Custom Fields (ACF Pro).
+- Advanced WordPress backend development.
+- Custom plugin and theme architecture.
+- WooCommerce customization and eCommerce development.
+- PHP object-oriented programming.
 - WordPress REST API and third-party integrations.
-- PHP OOP and backend architecture.
-- MySQL database design and optimization.
-- Website performance and security optimization.
-- Website maintenance, debugging and technical improvements.
+- MySQL database optimization.
+- WordPress security and performance engineering.
+- Website debugging, maintenance and technical improvements.
 
----
+## 🚀 Professional Expertise
 
-## 🚀 Professional Highlights
-
-| Category | Expertise |
+| Expertise | Technologies / Responsibilities |
 |---|---|
-| Professional Experience | 8.5+ Years |
-| Primary Technology | WordPress |
-| Backend Development | PHP |
+| CMS Development | WordPress |
+| Backend Engineering | PHP, OOP, MVC |
 | eCommerce | WooCommerce |
 | Plugin Development | Custom WordPress Plugins |
-| API Integration | REST API, JWT |
-| Database | MySQL / MariaDB |
-| CMS Development | WordPress |
-| Performance | Core Web Vitals Optimization |
-| Security | WordPress Security Practices |
+| Theme Development | Custom Themes |
+| API Integration | REST API, JWT, OAuth |
+| Database | MySQL, MariaDB |
+| Custom Fields | ACF Pro |
+| Performance | Caching, Core Web Vitals |
+| Security | Sanitization, Validation, Nonces |
 
 ---
 
-## 🛠 Technical Skills
+## 🛠️ Technical Stack
 
-### WordPress Development
+### WordPress Ecosystem
 
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
-![ACF](https://img.shields.io/badge/ACF%20Pro-2D6A4F?style=for-the-badge)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
+<img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white"/>
+<img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white"/>
+<img src="https://img.shields.io/badge/ACF_Pro-2D6A4F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Gutenberg-1E1E1E?style=for-the-badge"/>
+</p>
 
-- Custom WordPress Theme Development
-- Custom Plugin Architecture
-- WordPress Hooks and Filters
+- Custom WordPress Themes and Plugins
+- WordPress Actions and Filters
 - Custom Post Types and Taxonomies
-- Gutenberg Block Customization
+- Custom Gutenberg Blocks
 - Elementor Customization
 - ACF Pro Integration
-- WooCommerce Customization
+- WooCommerce Hooks and Filters
 - Payment Gateway Integration
 - WordPress REST API
 - WP-CLI
 - WordPress Multisite
-- Membership and LMS Solutions
 
 ### Backend Development
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_API-0E75B6?style=for-the-badge"/>
+</p>
 
-- Core PHP
-- Object-Oriented PHP
+- Core PHP and OOP
 - MVC Architecture
+- Backend Application Development
 - REST API Development
 - JWT Authentication
 - OAuth Integration
-- MySQL and MariaDB
-- Database Architecture
-- Query Optimization
+- Database Design
+- MySQL Query Optimization
 - Cron Jobs
-- Background Processing
-- Third-Party API Integration
+- Webhooks
+- Third-Party API Integrations
 
 ### Frontend Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+</p>
 
-- HTML5
-- CSS3
+- HTML5, CSS3
 - JavaScript ES6+
-- jQuery
-- AJAX
+- jQuery and AJAX
 - Bootstrap
 - Tailwind CSS
 - React Fundamentals
 
-### Development Tools
+### Tools & Development Environment
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
----
-
-## ⚡ Performance Engineering
-
-I focus on developing fast, stable and optimized WordPress websites.
-
-- Core Web Vitals Optimization
-- Database Query Optimization
-- Redis Object Caching
-- Browser and Page Caching
-- CDN Integration
-- Lazy Loading
-- Image Compression
-- CSS and JavaScript Optimization
-- Server-Side Optimization
-- WooCommerce Performance Improvements
-
----
-
-## 🔐 WordPress Security Expertise
-
-Security practices incorporated into my development workflow:
-
-- Nonce Verification
-- Input Sanitization
-- Data Validation
-- Output Escaping
-- SQL Injection Prevention
-- XSS Protection
-- CSRF Protection
-- Secure Authentication
-- Role and Capability Management
-- Secure REST API Development
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+</p>
 
 ---
 
 ## 🌍 Featured Professional Projects
 
-I have worked on WordPress-based websites across nonprofit, charity, business and service-oriented domains.
+My professional work includes charity platforms, nonprofit websites, service-based websites and custom WordPress solutions.
 
-### Charity & Non-Profit Platforms
+<table>
+<tr>
+<td width="50%">
 
-**1. Human Concern USA**
+### Human Concern USA
 
-Website: https://humanconcernusa.org/
+<a href="https://humanconcernusa.org/">
+<img src="https://image.thum.io/get/width/600/crop/400/https://humanconcernusa.org/" width="100%" alt="Human Concern USA website preview"/>
+</a>
 
-Category: Charity / Non-Profit
+**Category:** Charity / Non-Profit
 
-**2. Hijrah Foundation**
+<a href="https://humanconcernusa.org/">Visit Website →</a>
 
-Website: https://hijrah.org/
+</td>
+<td width="50%">
 
-Category: Foundation / Non-Profit
+### Hijrah Foundation
 
-**3. Step Up Mobility**
+<a href="https://hijrah.org/">
+<img src="https://image.thum.io/get/width/600/crop/400/https://hijrah.org/" width="100%" alt="Hijrah Foundation website preview"/>
+</a>
 
-Website: https://stepupmobility.com/
+**Category:** Foundation / Non-Profit
 
-Category: Mobility / Services
+<a href="https://hijrah.org/">Visit Website →</a>
 
-**4. Rise Relief**
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-Website: https://riserelief.org/
+### Step Up Mobility
 
-Category: Charity / Humanitarian
+<a href="https://stepupmobility.com/">
+<img src="https://image.thum.io/get/width/600/crop/400/https://stepupmobility.com/" width="100%" alt="Step Up Mobility website preview"/>
+</a>
 
-### Other Development Solutions
+**Category:** Mobility / Services
 
-- WooCommerce eCommerce Platforms
-- Custom Checkout Solutions
-- Payment Gateway Integrations
-- Custom WordPress Plugins
+<a href="https://stepupmobility.com/">Visit Website →</a>
+
+</td>
+<td width="50%">
+
+### Rise Relief
+
+<a href="https://riserelief.org/">
+<img src="https://image.thum.io/get/width/600/crop/400/https://riserelief.org/" width="100%" alt="Rise Relief website preview"/>
+</a>
+
+**Category:** Charity / Humanitarian
+
+<a href="https://riserelief.org/">Visit Website →</a>
+
+</td>
+</tr>
+</table>
+
+*These are public project references associated with my professional work. Exact implementation responsibilities can be discussed where permitted.*
+
+### Other Project Categories
+
+- Custom WooCommerce Stores
+- Custom Checkout and Payment Solutions
+- WordPress Plugin Development
 - Dynamic Content Management Systems
-- Third-Party API Integrations
+- API and CRM Integrations
 - Website Redesign and Optimization
-- WordPress Maintenance and Security
+- Website Maintenance and Security
 
-*Project references represent public websites associated with my professional work. Exact contribution and implementation scope can be discussed where disclosure is permitted.*
+---
+
+## ⚡ Performance Engineering
+
+I work on improving website performance through:
+
+- Core Web Vitals optimization.
+- Database query optimization.
+- Redis object caching where supported.
+- Browser and page caching.
+- CDN implementation.
+- Image compression and lazy loading.
+- CSS and JavaScript optimization.
+- Server-side performance improvements.
+- WooCommerce optimization.
+
+## 🔐 Security Engineering
+
+My WordPress security practices include:
+
+- Nonce verification.
+- Input sanitization and validation.
+- Output escaping.
+- Prepared database queries.
+- SQL injection prevention.
+- XSS and CSRF protection.
+- Secure authentication.
+- Role and capability management.
+- REST API permission checks.
 
 ---
 
 ## 🧩 Development Workflow
 
-I follow a structured development process to deliver reliable solutions.
-
 ```text
 Requirement Analysis
-        ↓
+        |
+        v
 Technical Planning
-        ↓
+        |
+        v
 Architecture & Database Design
-        ↓
+        |
+        v
 WordPress / PHP Development
-        ↓
+        |
+        v
 API & Third-Party Integrations
-        ↓
+        |
+        v
 Security Implementation
-        ↓
+        |
+        v
 Testing & Debugging
-        ↓
+        |
+        v
 Performance Optimization
-        ↓
+        |
+        v
 Deployment & Maintenance
 ```
 
-### Development Principles
-
-- Clean and maintainable code.
-- WordPress coding standards.
-- Reusable plugin and theme architecture.
-- Secure backend development.
-- Optimized database operations.
-- Performance-focused implementation.
-- Thorough debugging and testing.
-- Reliable project delivery.
-
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shubham197&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Stats" />
+### GitHub Statistics
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubham197&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=Shubham197&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=8B5CF6&text_color=CBD5E1&ring_color=06B6D4&include_all_commits=true" width="49%" alt="GitHub statistics"/>
 
-<img src="https://streak-stats.demolab.com?user=Shubham197&hide_border=true&theme=transparent" alt="GitHub Streak" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubham197&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=CBD5E1" width="49%" alt="Most used programming languages"/>
+
+### Contribution Streak
+
+<img src="https://streak-stats.demolab.com?user=Shubham197&hide_border=true&background=0B1220&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" width="80%" alt="GitHub contribution streak"/>
+
+### Contribution Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shubham197&bg_color=0B1220&color=CBD5E1&line=06B6D4&point=8B5CF6&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
 </div>
+
+> Note: GitHub analytics are generated by independent services. If a service is temporarily unavailable or rate-limited, its image may not load. These statistics reflect public GitHub activity and may not represent private repositories or all professional work.
 
 ---
 
@@ -260,29 +304,45 @@ I'm interested in opportunities involving:
 
 - Senior WordPress Developer
 - Senior WordPress Backend Developer
-- PHP Backend Developer
+- PHP / WordPress Engineer
 - WooCommerce Developer
 - WordPress Plugin Developer
 - WordPress Technical Lead
-- Website Performance and Maintenance
+- WordPress Maintenance and Optimization
 
-**Work Preferences:** Remote, suitable local opportunities, freelance and project-based development.
+**Preferred Work Mode:** Remote, suitable local opportunities and project-based freelance work.
+
+---
+
+## 🌐 My Portfolio
+
+<div align="center">
+
+<a href="https://shubham197.github.io/shubham-biswas-portfolio/">
+<img src="https://img.shields.io/badge/VISIT_MY_PROFESSIONAL_PORTFOLIO-EXPLORE_PROJECTS-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio"/>
+</a>
+
+**Explore my professional experience, projects, technical expertise and development work.**
+
+[🌐 shubham197.github.io/shubham-biswas-portfolio](https://shubham197.github.io/shubham-biswas-portfolio/)
+
+</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, businesses, recruiters and clients looking for reliable WordPress and PHP development expertise.
+Have a WordPress project, WooCommerce requirement, backend challenge or professional opportunity? Let's connect.
 
-| Contact | Details |
+| Contact | Information |
 |---|---|
 | Name | Shubham Biswas |
 | Email | shubham.biswas097@gmail.com |
 | Phone | +91 97602 74979 |
-| WhatsApp | [Chat on WhatsApp](https://wa.me/919760274979) |
-| Portfolio | [View Portfolio](https://shubham197.github.io/shubham-biswas-portfolio/) |
+| WhatsApp | [Send Message](https://wa.me/919760274979) |
+| Portfolio | [Visit Portfolio](https://shubham197.github.io/shubham-biswas-portfolio/) |
 | GitHub | [Shubham197](https://github.com/Shubham197) |
-| LinkedIn | [Professional Profile](https://www.linkedin.com/in/shubham-biswas-a2a51a435/) |
+| LinkedIn | [Connect on LinkedIn](https://www.linkedin.com/in/shubham-biswas-a2a51a435/) |
 | Location | Mohali, Punjab, India |
 
 ---
@@ -293,6 +353,6 @@ I'm always interested in connecting with developers, businesses, recruiters and 
 
 **Building scalable digital solutions with WordPress, PHP and WooCommerce.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0E75B6&height=100&section=footer" alt="Footer Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1220,164E8A,06B6D4&height=120&section=footer" width="100%" alt="Footer banner"/>
 
 </div>
