@@ -278,19 +278,9 @@ Deployment & Maintenance
 
 <div align="center">
 
-### GitHub Statistics
-
-<img src="https://github-readme-stats.vercel.app/api?username=Shubham197&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&icon_color=8B5CF6&text_color=CBD5E1&ring_color=06B6D4&include_all_commits=true" width="49%" alt="GitHub statistics"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubham197&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=CBD5E1" width="49%" alt="Most used programming languages"/>
-
 ### Contribution Streak
 
 <img src="https://streak-stats.demolab.com?user=Shubham197&hide_border=true&background=0B1220&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" width="80%" alt="GitHub contribution streak"/>
-
-### Contribution Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shubham197&bg_color=0B1220&color=CBD5E1&line=06B6D4&point=8B5CF6&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
 
 </div>
 
